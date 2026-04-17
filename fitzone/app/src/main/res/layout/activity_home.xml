@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#F5F5F5">
+
+    <!-- TITULO -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="FITZONE"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#000000"
+        android:layout_marginBottom="10dp"/>
+
+    <!-- BIENVENIDA -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Bienvenido querido usuario"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginTop="10dp"
+        android:textColor="#333333"/>
+
+    <!-- SUBTEXTO -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Selecciona la opción que deseas"
+        android:textSize="14sp"
+        android:textColor="#666666"
+        android:layout_marginTop="6dp"
+        android:layout_marginBottom="30dp"/>
+
+    <!-- BOTON VER CLASES -->
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="Ver clases disponibles"
+        android:layout_marginBottom="12dp"
+        android:background="#1976D2"
+        android:textColor="#FFFFFF"/>
+
+    <!-- BOTON RESERVAS -->
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="Mis reservas"
+        android:layout_marginBottom="12dp"
+        android:background="#1976D2"
+        android:textColor="#FFFFFF"/>
+
+    <!-- BOTON HISTORIAL -->
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="Historial"
+        android:layout_marginBottom="12dp"
+        android:background="#1976D2"
+        android:textColor="#FFFFFF"/>
+
+    <!-- BOTON PERFIL -->
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:text="Perfil"
+        android:background="#1976D2"
+        android:textColor="#FFFFFF"/>
+
+</LinearLayout>

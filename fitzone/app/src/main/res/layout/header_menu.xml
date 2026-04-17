@@ -1,0 +1,14 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="160dp"
+    android:background="#1976D2"
+    android:gravity="center"
+    android:orientation="vertical">
+
+    <TextView
+        android:text="FITZONE"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/white"/>
+
+</LinearLayout>
