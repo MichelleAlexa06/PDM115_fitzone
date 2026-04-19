@@ -12,6 +12,48 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Fitzone">
         <activity
+            android:name=".activity_editar_perfil"
+            android:exported="false" />
+        <activity
+            android:name=".activity_perfil"
+            android:exported="false" />
+        <activity
+            android:name=".activity_admi_crear_usuario"
+            android:exported="false" />
+        <activity
+            android:name=".activity_admin_eliminar_usuario"
+            android:exported="false" />
+        <activity
+            android:name=".activity_admin_editar_usuario"
+            android:exported="false" />
+        <activity
+            android:name=".activity_admin_usuario"
+            android:exported="false" />
+        <activity
+            android:name=".activity_admin_home"
+            android:exported="false" />
+        <activity
+            android:name=".activity_admin_reservas"
+            android:exported="false" />
+        <activity
+            android:name=".activity_admin_eliminar_instructor"
+            android:exported="false" />
+        <activity
+            android:name=".activity_admin_editar_instructor"
+            android:exported="false" />
+        <activity
+            android:name=".activity_admin_crear_instructor"
+            android:exported="false" />
+        <activity
+            android:name=".activity_admin_eliminar_clase"
+            android:exported="false" />
+        <activity
+            android:name=".activity_admin_editar_clase"
+            android:exported="false" />
+        <activity
+            android:name=".activity_admin_crear_clase"
+            android:exported="false" />
+        <activity
             android:name=".activity_admin_horarios"
             android:exported="false" />
         <activity

@@ -12,6 +12,8 @@
         android:orientation="vertical">
 
         <!-- TOOLBAR -->
+
+        <!-- AQUÍ IRÁ EL CONTENIDO DE CADA PANTALLA -->
         <androidx.appcompat.widget.Toolbar
             android:id="@+id/toolbar"
             android:layout_width="match_parent"
@@ -21,14 +23,13 @@
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:gravity="center"
                 android:text="FITZONE"
                 android:textColor="@android:color/white"
                 android:textSize="20sp"
-                android:gravity="center"
-                android:textStyle="bold"/>
+                android:textStyle="bold" />
         </androidx.appcompat.widget.Toolbar>
 
-        <!-- AQUÍ IRÁ EL CONTENIDO DE CADA PANTALLA -->
         <FrameLayout
             android:id="@+id/container"
             android:layout_width="match_parent"
